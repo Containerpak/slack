@@ -4,7 +4,7 @@
   "name": "Slack",
   "description": "Communicate with your team and organization.",
   "version": "4.52.155",
-  "image": "ghcr.io/containerpak/slack@sha256:8127f22ef556a0ddbcdea5c9ecb88a91a287d1976abe203b53886db2479f721c",
+  "image": "ghcr.io/containerpak/slack@sha256:0aeb8009fb45fa5ae5e9653044d08bf749e246ae67bc768fa9ca6cde893e5b54",
   "runtime_sources": [
     {
       "name": "slack-desktop-4.52.155-amd64.deb",
